@@ -3,10 +3,6 @@ name: Sync confirmed Olympiacos fixtures
 on:
   schedule:
     - cron: '5 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/sync-confirmed-fixtures.yml'
   workflow_dispatch:
 
 concurrency:
