@@ -293,8 +293,8 @@ DESCRIPTION:EuroLeague R17 | 📺 Novasports\n📺 TV: Novasports
 END:VEVENT
 BEGIN:VEVENT
 UID:oly-20261211-basket@sotiris
-DTSTART;TZID=Europe/Athens:20261218T211500
-DTEND;TZID=Europe/Athens:20261218T231500
+DTSTART;TZID=Europe/Athens:20261218T203000
+DTEND;TZID=Europe/Athens:20261218T223000
 SUMMARY:🏀 Ολυμπιακός - Παρτίζαν
 DTSTAMP:20261115T070000Z
 LOCATION:SUNEL Arena
@@ -302,8 +302,8 @@ DESCRIPTION:EuroLeague R18 | 📺 Novasports\n📺 TV: Novasports
 END:VEVENT
 BEGIN:VEVENT
 UID:oly-20261215-basket@sotiris
-DTSTART;TZID=Europe/Athens:20261222T213000
-DTEND;TZID=Europe/Athens:20261222T233000
+DTSTART;TZID=Europe/Athens:20261222T210000
+DTEND;TZID=Europe/Athens:20261222T230000
 SUMMARY:🏀 Μπάγερν Μονάχου - Ολυμπιακός
 DTSTAMP:20261115T070000Z
 DESCRIPTION:EuroLeague R19 | 📺 Novasports\n📺 TV: Novasports
@@ -318,8 +318,8 @@ DESCRIPTION:EuroLeague R20 | 📺 Novasports\n📺 TV: Novasports
 END:VEVENT
 BEGIN:VEVENT
 UID:oly-20261222-basket@sotiris
-DTSTART;TZID=Europe/Athens:20270108T214500
-DTEND;TZID=Europe/Athens:20270108T234500
+DTSTART;TZID=Europe/Athens:20270107T214500
+DTEND;TZID=Europe/Athens:20270107T234500
 SUMMARY:🏀 Ρεάλ Μαδρίτης - Ολυμπιακός
 DTSTAMP:20261115T070000Z
 DESCRIPTION:EuroLeague R21 | 📺 Novasports\n📺 TV: Novasports
@@ -570,7 +570,7 @@ BEGIN:VEVENT
 UID:oly-20261025-gbl@sotiris
 DTSTART;TZID=Europe/Athens:20261025T130000
 DTEND;TZID=Europe/Athens:20261025T150000
-SUMMARY:🏀 Ολυμπιακός - Προμηθέας Πάτρας
+SUMMARY:🏀 Προμηθέας Πατρών - Ολυμπιακός
 LOCATION:SUNEL Arena
 DESCRIPTION:Stoiximan GBL 2026-27 | Regular Season R4
 END:VEVENT
@@ -578,14 +578,14 @@ BEGIN:VEVENT
 UID:oly-20261101-gbl@sotiris
 DTSTART;TZID=Europe/Athens:20261101T130000
 DTEND;TZID=Europe/Athens:20261101T150000
-SUMMARY:🏀 Περιστέρι - Ολυμπιακός
+SUMMARY:🏀 Ολυμπιακός - Περιστέρι
 DESCRIPTION:Stoiximan GBL 2026-27 | Regular Season R5
 END:VEVENT
 BEGIN:VEVENT
 UID:oly-20261108-gbl@sotiris
 DTSTART;TZID=Europe/Athens:20261108T173000
 DTEND;TZID=Europe/Athens:20261108T193000
-SUMMARY:🏀 Ολυμπιακός - Μαρούσι
+SUMMARY:🏀 Μαρούσι - Ολυμπιακός
 LOCATION:SUNEL Arena
 DESCRIPTION:Stoiximan GBL 2026-27 | Regular Season R6
 END:VEVENT
